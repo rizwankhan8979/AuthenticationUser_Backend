@@ -72,6 +72,7 @@ public class UserController {
 
   public ResponseEntity<String> deleteByEmail(@PathVariable String email){
         String res=userService.deleteUSerByEmail(email);
+        System.out.println("Hello Rizwan Khan");
         return ResponseEntity.ok(res);
 
   }
