@@ -78,6 +78,8 @@ public class UserController {
 
   @GetMapping("/hello")
   public String getSomeData(){
-        return "Hello Calculate New PR Here : ";
+        return "Hello Calculate New PR Here : Hello Rizwan Khan  Ji";
+
   }
+
 }
