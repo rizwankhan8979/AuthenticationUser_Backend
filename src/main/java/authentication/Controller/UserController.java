@@ -3,6 +3,7 @@ package authentication.Controller;
 import authentication.Dtos.ResponseUser;
 import authentication.Entity.User;
 import authentication.Service.UserService;
+import lombok.Getter;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -73,5 +74,10 @@ public class UserController {
         String res=userService.deleteUSerByEmail(email);
         return ResponseEntity.ok(res);
 
+  }
+
+  @GetMapping("/hello")
+  public String getSomeData(){
+        return "Hello Calculate New PR Here : ";
   }
 }
