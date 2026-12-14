@@ -4,12 +4,17 @@ import authentication.Dtos.ResponseUser;
 import authentication.Entity.User;
 import authentication.Exception.UserNotFoundExcepton;
 import authentication.Repository.UserRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import java.util.ArrayList;
 import java.util.List;
 
 @Service
 public class UserService {
+
+    @Autowired
+    private PasswordEncoder passwordEncoder;
 
     private UserRepository userRepository;
 
